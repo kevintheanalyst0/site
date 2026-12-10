@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>poster</title>
+<style>@font-face{font-family:"Hanken Grotesk";src:url("../fonts/hanken-latin.woff2") format("woff2");font-weight:100 900}html,body{margin:0;background:#222}canvas{display:block}</style>
+</head><body><canvas id="c" width="1280" height="842"></canvas>
+<script type="module">
+const name = new URLSearchParams(location.search).get("p");
+const mod = await import(`./${name}.js`);
+await document.fonts.load('500 40px "Hanken Grotesk"'); await document.fonts.load('600 40px "Hanken Grotesk"'); await document.fonts.load('700 40px "Hanken Grotesk"');
+const g = document.getElementById("c").getContext("2d");
+window.poster = { duration: mod.DURATION, render(t) { g.save(); g.clearRect(0, 0, 1280, 842); mod.draw(g, t); g.restore(); return document.getElementById("c").toDataURL("image/jpeg", 0.94); } };
+document.title = "ready";
+</script></body></html>

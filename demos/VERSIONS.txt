@@ -1,0 +1,8 @@
+reporte: weekly-report 7cfa83a
+cobranza: collections-reminders bb75930
+cuadre: bank-reconciliation 9ebf3c8
+tablero: dashboards 0128313
+pedidos: purchase-orders df6628c
+listas: clean-lists b3a3bcd
+comisiones: commissions 65ac0e4
+aviso: expiry-alerts 71e799c

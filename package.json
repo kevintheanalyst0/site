@@ -1,0 +1,26 @@
+{
+  "name": "site",
+  "version": "0.1.0",
+  "description": "Cuadra: the site. WebGL ribbon of live examples.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node tools/serve.mjs 4300",
+    "test": "node --test \"tests/*.test.js\"",
+    "videos": "node tools/record-demos.mjs",
+    "shots": "node tools/shots.mjs",
+    "browser-test": "node tests/browser.mjs",
+    "posters": "node tools/render-posters.mjs",
+    "demos": "node tools/sync-demos.mjs",
+    "dist": "node tools/build-dist.mjs",
+    "icons": "node tools/make-icons.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.3.0",
+    "playwright": "^1.65.1"
+  }
+}

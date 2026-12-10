@@ -1,0 +1,290 @@
+{
+  "brand": "Cuadra",
+  "mediaVersion": "20261117q",
+  "cards": [
+    {
+      "id": "reporte",
+      "title": "Un reporte que se arma solo",
+      "kind": "video",
+      "video": "media/reporte",
+      "detail": {
+        "text": "Cada semana alguien junta los archivos de ventas, los suma y arma el reporte a mano. En este ejemplo basta soltar el archivo: aparecen las ventas contra la semana anterior, los días, los productos que más se vendieron y cada sucursal, listos para bajar en Excel o guardar como PDF.",
+        "tags": [
+          "Ejemplo",
+          "Datos inventados",
+          "2026"
+        ],
+        "demo": "demos/reporte/index.html?sample",
+        "demoLabel": "Probar el ejemplo",
+        "media": [
+          {
+            "kind": "video",
+            "src": "media/demo/reporte"
+          },
+          {
+            "kind": "image",
+            "src": "media/detail/reporte-1.jpg",
+            "alt": "Pantalla del reporte semanal de ejemplo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cobranza",
+      "title": "Cobros al día",
+      "kind": "video",
+      "video": "media/cobranza",
+      "detail": {
+        "text": "Las facturas pendientes viven en un Excel y cada semana alguien revisa a mano quién ya se pasó de fecha. Este ejemplo ordena cada factura por días de atraso, muestra lo que debe cada cliente y deja un borrador de mensaje, amable al principio y más firme con el tiempo, que tú revisas y mandas.",
+        "tags": [
+          "Ejemplo",
+          "Datos inventados",
+          "2026"
+        ],
+        "demo": "demos/cobranza/index.html?sample",
+        "demoLabel": "Probar el ejemplo",
+        "media": [
+          {
+            "kind": "video",
+            "src": "media/demo/cobranza"
+          },
+          {
+            "kind": "image",
+            "src": "media/detail/cobranza-1.jpg",
+            "alt": "Resumen de saldos por antigüedad"
+          },
+          {
+            "kind": "image",
+            "src": "media/detail/cobranza-2.jpg",
+            "alt": "Un cliente con sus facturas y su mensaje"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cuadre",
+      "title": "Que el banco cuadre",
+      "kind": "video",
+      "video": "media/cuadre",
+      "detail": {
+        "text": "Al cierre alguien palomea línea por línea el estado de cuenta contra los cobros. Este ejemplo cruza el banco con tus cobros: lo que cuadra, lo que llegó con diferencia, los depósitos sin dueño y lo que todavía viene en camino, con la razón de cada caso.",
+        "tags": [
+          "Ejemplo",
+          "Datos inventados",
+          "2026"
+        ],
+        "demo": "demos/cuadre/index.html?sample",
+        "demoLabel": "Probar el ejemplo",
+        "media": [
+          {
+            "kind": "video",
+            "src": "media/demo/cuadre"
+          },
+          {
+            "kind": "image",
+            "src": "media/detail/cuadre-1.jpg",
+            "alt": "Resumen del cuadre del banco"
+          },
+          {
+            "kind": "image",
+            "src": "media/detail/cuadre-2.jpg",
+            "alt": "El detalle de una línea que hay que revisar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tablero",
+      "title": "Tablero en tu celular",
+      "kind": "video",
+      "video": "media/tablero",
+      "detail": {
+        "text": "Para saber cómo va el negocio alguien tiene que armar un reporte, y la respuesta llega cuando ya pasó la semana. Este tablero cabe en tu celular: abre en el mes en curso y te enseña lo que llevas vendido contra el periodo anterior, cuánto va de la meta y a dónde llegarías al ritmo de hoy. Todo se toca con el dedo: una sucursal, un vendedor o una barra ajustan el resto de la pantalla, y lo guardas como un solo archivo para mandarlo por correo o chat.",
+        "tags": [
+          "Ejemplo",
+          "Datos inventados",
+          "2026"
+        ],
+        "demo": "demos/tablero/index.html?sample",
+        "demoLabel": "Probar el ejemplo (mejor en tu celular)",
+        "media": [
+          {
+            "kind": "video",
+            "src": "media/demo/tablero"
+          },
+          {
+            "kind": "image",
+            "src": "media/detail/tablero-1.jpg",
+            "alt": "El tablero en el celular: el resumen del mes y cada sucursal contra su meta"
+          },
+          {
+            "kind": "image",
+            "src": "media/detail/tablero-2.jpg",
+            "alt": "El tablero en el celular: los filtros y los vendedores"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aviso",
+      "title": "Que nada se te venza",
+      "kind": "video",
+      "video": "media/aviso",
+      "detail": {
+        "text": "El seguro, el permiso, la licencia del programa: cada uno vence otro día y casi siempre nos enteramos cuando ya venció. Este ejemplo revisa tus fechas y tu inventario todos los días y manda un solo correo con lo nuevo, de lo más urgente a lo menos. Cada cosa se avisa una vez, y si renuevas o repones, el aviso se reinicia solo. Puedes mover la fecha para ver qué avisaría cualquier otro día.",
+        "tags": [
+          "Ejemplo",
+          "Datos inventados",
+          "2026"
+        ],
+        "demo": "demos/aviso/index.html?sample",
+        "demoLabel": "Probar el ejemplo",
+        "media": [
+          {
+            "kind": "video",
+            "src": "media/demo/aviso"
+          },
+          {
+            "kind": "image",
+            "src": "media/detail/aviso-1.jpg",
+            "alt": "Lo que vence, ordenado por urgencia"
+          },
+          {
+            "kind": "image",
+            "src": "media/detail/aviso-2.jpg",
+            "alt": "El correo de aviso"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pedidos",
+      "title": "Control sobre tus pedidos",
+      "kind": "video",
+      "video": "media/pedidos",
+      "detail": {
+        "text": "Cada semana alguien recorre el almacén, revisa qué se acaba y arma a ojo los pedidos a cada proveedor. Este ejemplo lo hace con tus ventas recientes y tu inventario: un pedido por proveedor, con cuántas piezas y cajas y cuánto cuesta, y para cada producto la explicación de por qué esa cantidad. Te avisa si un pedido no llega al mínimo del proveedor y qué datos se ven raros. Tú lo revisas y lo mandas; el pedido sugerido es tan bueno como tu inventario.",
+        "tags": [
+          "Ejemplo",
+          "Datos inventados",
+          "2026"
+        ],
+        "demo": "demos/pedidos/index.html?sample",
+        "demoLabel": "Probar el ejemplo",
+        "media": [
+          {
+            "kind": "video",
+            "src": "media/demo/pedidos"
+          },
+          {
+            "kind": "image",
+            "src": "media/detail/pedidos-1.jpg",
+            "alt": "Pedidos por proveedor"
+          },
+          {
+            "kind": "image",
+            "src": "media/detail/pedidos-2.jpg",
+            "alt": "Avisos sobre los datos: lo que se ve raro antes de pedir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listas",
+      "title": "Una sola lista",
+      "kind": "video",
+      "video": "media/listas",
+      "detail": {
+        "text": "Los clientes viven en varios archivos y cada uno los escribe distinto: con acento y sin acento, en mayúsculas, con una letra de más. Este ejemplo lee cinco listas juntas, junta solo lo repetido que es obvio y te muestra lo dudoso de uno en uno, con las dos fichas lado a lado y un clic. Al final hay una sola lista, con de dónde salió cada dato, y cualquier unión se puede deshacer. No es perfecta al 100 %: lo dudoso lo revisa una persona en minutos.",
+        "tags": [
+          "Ejemplo",
+          "Datos inventados",
+          "2026"
+        ],
+        "demo": "demos/listas/index.html?sample",
+        "demoLabel": "Probar el ejemplo",
+        "media": [
+          {
+            "kind": "video",
+            "src": "media/demo/listas"
+          },
+          {
+            "kind": "image",
+            "src": "media/detail/listas-1.jpg",
+            "alt": "Un caso dudoso: las dos fichas lado a lado"
+          },
+          {
+            "kind": "image",
+            "src": "media/detail/listas-2.jpg",
+            "alt": "La lista maestra con de dónde sale cada dato"
+          }
+        ]
+      }
+    },
+    {
+      "id": "comisiones",
+      "title": "Cada comisión, explicada",
+      "kind": "video",
+      "video": "media/comisiones",
+      "detail": {
+        "text": "Cada fin de mes alguien hace la cuenta de lo que le toca a cada vendedor, y si preguntan cómo salió, nadie puede enseñar la cuenta. Este ejemplo arma un estado por vendedor con cada número explicado: lo vendido, lo devuelto, el porcentaje de cada categoría, el escalón y el bono, y al pie las reglas con las que se calculó. Las reglas las pone y las firma el cliente; si falta una, la página no calcula en lugar de adivinar.",
+        "tags": [
+          "Ejemplo",
+          "Datos inventados",
+          "2026"
+        ],
+        "demo": "demos/comisiones/index.html?sample",
+        "demoLabel": "Probar el ejemplo",
+        "media": [
+          {
+            "kind": "video",
+            "src": "media/demo/comisiones"
+          },
+          {
+            "kind": "image",
+            "src": "media/detail/comisiones-1.jpg",
+            "alt": "El resumen del mes con el total de cada vendedor"
+          },
+          {
+            "kind": "image",
+            "src": "media/detail/comisiones-2.jpg",
+            "alt": "Un estado con cada número y su fórmula"
+          }
+        ]
+      }
+    },
+    {
+      "id": "contacto",
+      "title": "Escríbeme",
+      "kind": "cta",
+      "video": "media/contacto",
+      "line": "¿Qué te quita tiempo?"
+    }
+  ],
+  "soon": [],
+  "tags": [
+    "Reportes",
+    "Tableros",
+    "Correos automáticos",
+    "Cobranza",
+    "Bancos",
+    "Avisos",
+    "Páginas web",
+    "Automatización"
+  ],
+  "contact": {
+    "email": "castillok54@gmail.com",
+    "whatsapp": "524431692514",
+    "person": "Kevin Castillo",
+    "city": "Morelia",
+    "phone": "443 169 2514"
+  },
+  "topics": [
+    "Tableros",
+    "Correos automáticos",
+    "Reportes",
+    "Cobranza",
+    "Bancos",
+    "Otra cosa"
+  ]
+}
